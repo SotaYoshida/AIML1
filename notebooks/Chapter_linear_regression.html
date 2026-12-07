@@ -27,34 +27,34 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=a3416100" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8c577342" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <script src="../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
 
     <script src="../_static/documentation_options.js?v=1cf7f4d9"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
-    <script>let toggleHintShow = 'クリックして表示';</script>
-    <script>let toggleHintHide = 'クリックして非表示';</script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
     <script src="../_static/translations.js?v=91613774"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="../_static/design-tabs.js?v=f930bc37"></script>
@@ -65,7 +65,6 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks/Chapter_linear_regression';</script>
-    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="索引" href="../genindex.html" />
     <link rel="search" title="検索" href="../search.html" />
     <link rel="next" title="7. ガウス過程（Gaussian Process）" href="Chapter_GaussianProcess.html" />
@@ -73,26 +72,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="ja"/>
   <meta name="docsearch:version" content="" />
-  
-    
-    <script src="../_static/searchtools.js"></script>
-    <script src="../_static/language_data.js"></script>
-    <script src="../searchindex.js"></script>
-  
   </head>
-  <body data-default-mode="">
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">本文へスキップ</a></div>
-
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>トップに戻る</button>
-  
-  
-  
+
   
   <dialog id="pst-search-dialog">
     
@@ -118,7 +111,7 @@
 </div>
 
   
-    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
     </header>
   
 
@@ -308,7 +301,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  class="btn btn-sm btn-fullscreen-button"
   title="全画面モード"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -332,7 +325,7 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="検索" aria-label="検索" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -354,14 +347,26 @@
                 <h2> 目次 </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">6.1. 線形回帰の一般的な性質</a><ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit-l2">6.1.1. <span class="math notranslate nohighlight">\(\clubsuit\)</span> L2正則化項がある場合への拡張</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">6.1.2. データの規模に関する注意点</a></li>
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">6.1. データと予測を行列で表す</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">6.2. 最小二乗法から閉形式の解へ</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">6.2.1. 二乗誤差を最小にする</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">6.2.2. 勾配を0にすると正規方程式が得られる</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">6.2.3. 解は行列・ベクトルの演算で書ける</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit">6.2. <span class="math notranslate nohighlight">\(\clubsuit\)</span> ベイズ線形回帰</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">6.3. 学習の振り返りのためのチェックリスト</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">6.3. 数値例: 3次多項式を当てはめる</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">6.3.1. 数値計算とデータの規模に関する注意点</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">6.4. 学習の振り返りのためのチェックリスト</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit-l2">6.5. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 補足: L2正則化とベイズ的な解釈</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#l2">6.5.1. L2正則化を加えても閉じた形で解ける</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">6.5.2. 準備: ガウス雑音のもとでは最小二乗法は最尤推定になる</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mapl2">6.5.3. ガウス事前分布によるMAP推定とL2正則化</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">6.5.4. さらに: 重みの事後分布と予測の不確かさ</a></li>
+</ul>
+</li>
 </ul>
             </nav>
         </div>
@@ -376,396 +381,486 @@
   <section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1><span class="section-number">6. </span>線形回帰<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <p>この章では、前章の単回帰を拡張した線形回帰について解説する。</p>
-<p>最も単純な線形回帰は、以下の多項式回帰である。</p>
+<p>線形回帰の具体例として、まず以下の多項式回帰を考えよう。</p>
 <div class="tip admonition">
 <p class="admonition-title">定義: 多項式回帰</p>
-<p>回帰曲線を、多項式の重み付き和で表現する回帰を <strong>多項式回帰(polynomial regression)</strong> と呼ぶ。</p>
+<p>回帰曲線を、多項式の形で表現する回帰を <strong>多項式回帰 (polynomial regression)</strong> と呼ぶ。</p>
 <div class="math notranslate nohighlight">
 \[
-y(x, \boldsymbol{w}) = w_0 + w_1 x + w_2 x^2 + \cdots + w_p x^p = \sum_{j=0}^p w_j x^j
+y(x,\boldsymbol{w})=w_0+w_1x+w_2x^2+\cdots+w_px^p
+=\sum_{j=0}^{p}w_jx^j
 \]</div>
-<p>ここで、<span class="math notranslate nohighlight">\(x\)</span>は入力変数、<span class="math notranslate nohighlight">\(y\)</span>は出力変数、<span class="math notranslate nohighlight">\(w\)</span>はパラメータベクトル、<span class="math notranslate nohighlight">\(p\)</span>は多項式の次数である。</p>
+<p>ここで、<span class="math notranslate nohighlight">\(x\)</span> は入力変数、<span class="math notranslate nohighlight">\(y\)</span> はモデルの出力、<span class="math notranslate nohighlight">\(\boldsymbol{w}=(w_0,\ldots,w_p)^T\)</span> は重みのベクトル、<span class="math notranslate nohighlight">\(p\)</span> は多項式の次数である。</p>
 </div>
-<p>線形回帰(Linear Regression)はしばし、この多項式回帰を指すこともあるが、
-より一般には、基底関数と呼ばれる関数を用いた定義となる:</p>
+<p>多項式の <span class="math notranslate nohighlight">\(1,x,x^2,\ldots\)</span> を、あらかじめ決めた関数 <span class="math notranslate nohighlight">\(\phi_0(x),\phi_1(x),\ldots\)</span> に置き換えると、より一般的なモデルになる。</p>
 <div class="tip admonition">
 <p class="admonition-title">定義: 線形回帰</p>
+<p><strong>基底関数</strong> <span class="math notranslate nohighlight">\(\phi_j(x)\)</span> を重み付きで重ね合わせたモデル</p>
 <div class="math notranslate nohighlight">
 \[
-y(x,{\bf w})= \sum^{M-1}_{j=0} w_j \phi_j(x) = {\bf w}^T\boldsymbol{\phi}(x)
+y(x,\boldsymbol{w})=\sum_{j=0}^{M-1}w_j\phi_j(x)
+=\boldsymbol{\phi}(x)^T\boldsymbol{w},
+\qquad
+\boldsymbol{\phi}(x)=(\phi_0(x),\ldots,\phi_{M-1}(x))^T
 \]</div>
-<p>ここで、<span class="math notranslate nohighlight">\(\boldsymbol{\phi}(x)\)</span>は<strong>基底関数</strong>と呼ばれる。
-&quot;線形&quot;の意味するところは、基底関数の形状が線形であることではなく、基底関数を重ね合わせるパラメータ(重み)<span class="math notranslate nohighlight">\(\boldsymbol{w}\)</span>それぞれについて、1次式で表されることを指す。</p>
+<p>を用いる回帰を <strong>線形回帰 (linear regression)</strong> と呼ぶ。<span class="math notranslate nohighlight">\(M\)</span> は基底関数の数であり、重みの数でもある。
+「線形」とは、入力 <span class="math notranslate nohighlight">\(x\)</span> に対してではなく、<strong>重み <span class="math notranslate nohighlight">\(\boldsymbol{w}\)</span> に対して線形</strong>であることを意味する。</p>
 </div>
-<p>上記の基底関数としては、ガウス型基底関数、シグモイド基底関数、スプライン基底関数、フーリエ基底関数などがある。
-<strong>「幾つかの関数を重みをつけて重ね合わせることで、データをうまく表現するような柔軟な関数を作る」</strong> というイメージを持つと良い。</p>
+<p><span class="math notranslate nohighlight">\(p\)</span> 次の多項式回帰は、<span class="math notranslate nohighlight">\(M=p+1\)</span>、<span class="math notranslate nohighlight">\(\boldsymbol{\phi}(x)=(1,x,\ldots,x^p)^T\)</span> とした線形回帰の一例である。
+このほかにも、ガウス型基底関数、シグモイド基底関数、スプライン基底関数、フーリエ基底関数などを使える。
+<strong>「幾つかの関数を重みをつけて重ね合わせることで、データをうまく表現するような柔軟な関数を作る」</strong> というイメージを持つと良い。
+以下では基底関数の形を固定し、重みだけを求める。</p>
 <section id="id2">
-<h2><span class="section-number">6.1. </span>線形回帰の一般的な性質<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<p>線形回帰モデル:<span class="math notranslate nohighlight">\(y(x,{\bf w})= \sum^{M-1}_{j=0} w_j \phi_j(x) = {\bf w}^T\boldsymbol{\phi}(x)\)</span>を考える。</p>
-<p>ここで<span class="math notranslate nohighlight">\(\boldsymbol{\phi}(x)\)</span>は基底関数のベクトルで、<span class="math notranslate nohighlight">\(p\)</span>次の多項式回帰の場合は<span class="math notranslate nohighlight">\(\boldsymbol{\phi}(x)=(1, x, x^2, \ldots, x^p)^T\)</span>となる。実際に、ベクトルの内積の形で書き下すと<span class="math notranslate nohighlight">\({\bf w}^T\boldsymbol{\phi}(x)=w_0 + w_1x+ w_2x^2+ \cdots + w_{p}x^p\)</span>となり、<span class="math notranslate nohighlight">\(p\)</span>次多項式の出力を与えることがわかる。</p>
-<p>さて目標変数<span class="math notranslate nohighlight">\(t_i\)</span> (あるいは観測値)が、<span class="math notranslate nohighlight">\(y(x_i,{\bf w})\)</span>と平均0、精度<span class="math notranslate nohighlight">\(\beta\equiv 1/\sigma^2\)</span>の誤差<span class="math notranslate nohighlight">\(\epsilon_i\)</span>の和:  <span class="math notranslate nohighlight">\(t_i=y(x_i,{\bf w})+\epsilon_i\)</span>で与えられていると仮定する。
-つまり、<span class="math notranslate nohighlight">\(t\)</span>の確率分布が<span class="math notranslate nohighlight">\(p(t|x,{\bf w},\beta) = \mathcal{N}(t|y(x,{\bf w}),\beta^{-1})\)</span>で与えられるとする。</p>
-<p>いまデータ点が<span class="math notranslate nohighlight">\(D\)</span>個あるとする。入力<span class="math notranslate nohighlight">\(\boldsymbol{\mathrm{X}}=\{x_1, x_2, \ldots, x_D\}\)</span>と、対応する目標値を<span class="math notranslate nohighlight">\(\boldsymbol{\mathrm{t}}=\{t_1,t_2,\ldots, t_D\}\)</span>と表すことにしておこう。</p>
-<p>これらのデータ点が上の分布<span class="math notranslate nohighlight">\(p(t|x,{\bf w},\beta)\)</span>から独立に生成されたと仮定すると、データの目標変数についての確率分布は</p>
+<h2><span class="section-number">6.1. </span>データと予測を行列で表す<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
+<p><span class="math notranslate nohighlight">\(N\)</span> 個のデータ <span class="math notranslate nohighlight">\(\{(x_1,t_1),\ldots,(x_N,t_N)\}\)</span> が与えられたとする。
+<span class="math notranslate nohighlight">\(t_n\)</span> は入力 <span class="math notranslate nohighlight">\(x_n\)</span> に対応する観測値（目標値）である。これらを縦に並べて</p>
 <div class="math notranslate nohighlight">
 \[
-p(\boldsymbol{\mathrm{t}}|\boldsymbol{\mathrm{X}},{\bf w},\beta) = \prod^D_{n=1} \mathcal{N}(t_n|{\bf w}^T \boldsymbol{\phi}(x_n) ,\beta^{-1})
+\boldsymbol{t}=(t_1,\ldots,t_N)^T
 \]</div>
-<p>で与えられる。つまり、(少々くどいが)<span class="math notranslate nohighlight">\(t\)</span>の各点が<span class="math notranslate nohighlight">\(y(x,{\bf w})\)</span>の周りに、精度<span class="math notranslate nohighlight">\(\beta\)</span>のガウス分布でばらついているということである。</p>
-<p>(以下では、確率分布の条件部分にある<span class="math notranslate nohighlight">\(x\)</span>などを適宜省略する)このとき、<strong>対数尤度</strong>と呼ばれる量は</p>
-<div class="math notranslate nohighlight">
-\[
-\ln p(\boldsymbol{\mathrm{t}}|{\bf w},\beta) = \sum^D_{n=1} \ln \mathcal{N}(t_n|{\bf w}^T\boldsymbol{\phi}(x_n),
-\beta^{-1}) = \frac{D}{2}\ln\beta - \frac{D}{2}\ln(2\pi) -\beta E_D({\bf w})
-\]</div>
-<p>となる。なお、<span class="math notranslate nohighlight">\(\phi(x_n)\)</span>は点<span class="math notranslate nohighlight">\(x_n\)</span>における基底関数値を並べた<span class="math notranslate nohighlight">\(M\)</span>次元のベクトルで、<span class="math notranslate nohighlight">\(E_D\)</span>は二乗和誤差:</p>
-<div class="math notranslate nohighlight">
-\[
-E_D({\bf w}) \equiv \frac{1}{2}\sum^D_{n=1} \left( t_n- {\bf w}^T \boldsymbol{\phi}( x_n)  \right)^2
-\]</div>
-<p>で、前の2つの項はモデルパラメータ<span class="math notranslate nohighlight">\({\bf w}\)</span>に依存しないことから、<strong>対数尤度の最大化</strong>が、<strong>二乗和誤差の最小化と等価</strong>であることがわかる。</p>
-<p>対数尤度の勾配を書き下し、勾配を用いて対数尤度の最大化(<strong>最尤推定</strong>と呼ぶ)を考えよう。つまり</p>
-<div class="math notranslate nohighlight">
-\[
-\nabla_\mathbf{w} \ln p(\boldsymbol{\mathrm{t}}|{\bf w},\beta) = \beta \sum^D_{n=1} \left( t_n -{\bf w}^T \boldsymbol{\phi}(x_n) \right) \boldsymbol{\phi}(x_n) =0
-\]</div>
-<p>の(p次元ベクトルに対する)方程式の根を求めてやれば良い。</p>
-<p>上の式を変形すると</p>
-<div class="math notranslate nohighlight">
-\[
-\sum^D_{n=1} t_n \boldsymbol{\phi}(x_n) = \sum^D_{n=1} ({\bf w}^T \boldsymbol{\phi}(x_n)) \boldsymbol{\phi}(x_n)
-\]</div>
-<p>となり、これを<span class="math notranslate nohighlight">\({\bf w}\)</span>について解くことで、</p>
-<div class="math notranslate nohighlight">
-\[
-{\bf w} = ( \boldsymbol{\Phi}^T\boldsymbol{\Phi}  )^{-1} \boldsymbol{\Phi}^T \boldsymbol{t}
-\]</div>
-<p>が根であることがわかる。
-ここで、<span class="math notranslate nohighlight">\(\boldsymbol{t}\)</span>は目標値ベクトルで、<span class="math notranslate nohighlight">\(\boldsymbol{t}=(t_1, t_2, \ldots, t_D)^T\)</span>で与えられる。
-また、<span class="math notranslate nohighlight">\(\boldsymbol{\Phi}\)</span>は計画行列(Design Matrix)と呼ばれ、<span class="math notranslate nohighlight">\(\boldsymbol{\Phi}_{nj} = \phi_j(x_n)\)</span>で与えられる。顕に書くと...</p>
+<p>と表す。また、各入力での基底関数の値を並べた <span class="math notranslate nohighlight">\(N\times M\)</span> 行列を <strong>計画行列 (design matrix)</strong> と呼ぶ。</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}
-\boldsymbol{\Phi} =
+\boldsymbol{\Phi}=
 \begin{pmatrix}
-\phi_1(x_1) &amp; \phi_2(x_1) &amp; \cdots &amp; \phi_{M}(x_1) \\
-\phi_1(x_2) &amp; \phi_2(x_2) &amp; \cdots &amp; \phi_{M}(x_2) \\
-\vdots &amp; \vdots &amp; \ddots &amp; \vdots \\
-\phi_1(x_D) &amp; \phi_2(x_D) &amp; \cdots &amp; \phi_{M}(x_D) \\
+\phi_0(x_1)&amp;\phi_1(x_1)&amp;\cdots&amp;\phi_{M-1}(x_1)\\
+\phi_0(x_2)&amp;\phi_1(x_2)&amp;\cdots&amp;\phi_{M-1}(x_2)\\
+\vdots&amp;\vdots&amp;\ddots&amp;\vdots\\
+\phi_0(x_N)&amp;\phi_1(x_N)&amp;\cdots&amp;\phi_{M-1}(x_N)
 \end{pmatrix}
-= \begin{pmatrix}
-\boldsymbol{\phi}(x_1)^T \\
-\boldsymbol{\phi}(x_2)^T \\
-\vdots \\
-\boldsymbol{\phi}(x_D)^T \\
+=\begin{pmatrix}
+\boldsymbol{\phi}(x_1)^T\\
+\boldsymbol{\phi}(x_2)^T\\
+\vdots\\
+\boldsymbol{\phi}(x_N)^T
 \end{pmatrix}
 \end{split}\]</div>
-<p>多項式回帰の場合は</p>
+<p><strong>1行が1個のデータ、1列が1個の基底関数に対応する</strong>。
+多項式回帰なら、計画行列は</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}
-\boldsymbol{\Phi} =
+\boldsymbol{\Phi}=
 \begin{pmatrix}
-1 &amp; x_1 &amp; x_1^2 &amp; \cdots &amp; x_1^p \\
-1 &amp; x_2 &amp; x_2^2 &amp; \cdots &amp; x_2^p \\
-\vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\
-1 &amp; x_D &amp; x_D^2 &amp; \cdots &amp; x_D^p \\
+1&amp;x_1&amp;x_1^2&amp;\cdots&amp;x_1^p\\
+1&amp;x_2&amp;x_2^2&amp;\cdots&amp;x_2^p\\
+\vdots&amp;\vdots&amp;\vdots&amp;\ddots&amp;\vdots\\
+1&amp;x_N&amp;x_N^2&amp;\cdots&amp;x_N^p
 \end{pmatrix}
 \end{split}\]</div>
-<p>つまり、<strong>最尤推定を与えるパラメータ<span class="math notranslate nohighlight">\({\bf w}_{ML}\)</span>は、観測値ベクトル<span class="math notranslate nohighlight">\(\boldsymbol{t}\)</span>と計画行列<span class="math notranslate nohighlight">\(\boldsymbol{\Phi}\)</span>を用いて閉じた形で与えられる</strong>。
-別の言い方をすると、<span class="math notranslate nohighlight">\(\boldsymbol{w}\)</span>の値を少しずつ変えて対数尤度を最大化するような反復計算を行う必要がなく、ベクトル・行列の演算だけで最尤推定が求まる。この点が最も重要である。
-なお、ここでは暗黙のうちに、<span class="math notranslate nohighlight">\(\boldsymbol{\Phi}^T\boldsymbol{\Phi}\)</span>の逆行列が数値的に安定に計算できることを仮定している。</p>
-<p>ちなみに...上ではわざわざ観測値が予測値の周りに精度<span class="math notranslate nohighlight">\(\beta\)</span>のガウス分布でばらついていると仮定したが、実際にはこの仮定は、上記の最尤推定の結果を導くためには必要ない。
-後のベイズ線形回帰の導入のために便宜上この仮定を置いた。混乱した人のために、<span class="math notranslate nohighlight">\(\beta\)</span>を省いた形での議論を再度整理しておこう:</p>
-<ol class="arabic">
-<li><p>下記のようなデータ点<span class="math notranslate nohighlight">\(D\)</span>個が与えられたとする:</p>
+<p>となる。この表記を使えば、全データ点での予測値をまとめて</p>
 <div class="math notranslate nohighlight">
 \[
-    \{(x_1,t_1), (x_2,t_2), \ldots, (x_D,t_D)\}
-    \]</div>
-</li>
-<li><p>これらのデータ点を、基底関数<span class="math notranslate nohighlight">\(\boldsymbol{\phi}(x)\)</span>を用いた線形回帰モデル<span class="math notranslate nohighlight">\(y(x,{\bf w})={\bf w}^T \boldsymbol{\phi}(x)\)</span>で表現したいとする。</p></li>
-<li><p>このとき、<span class="math notranslate nohighlight">\(\boldsymbol{w}\)</span>を、二乗誤差を最小化するように決定したい。</p>
+\boldsymbol{y}=\boldsymbol{\Phi}\boldsymbol{w}
+\]</div>
+<p>と書ける。<span class="math notranslate nohighlight">\(\boldsymbol{\Phi}\)</span> は入力と基底関数から決まり、未知なのは <span class="math notranslate nohighlight">\(M\)</span> 次元の重み <span class="math notranslate nohighlight">\(\boldsymbol{w}\)</span> である。</p>
+</section>
+<section id="id3">
+<h2><span class="section-number">6.2. </span>最小二乗法から閉形式の解へ<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
+<section id="id4">
+<h3><span class="section-number">6.2.1. </span>二乗誤差を最小にする<a class="headerlink" href="#id4" title="Link to this heading">#</a></h3>
+<p>予測 <span class="math notranslate nohighlight">\(\boldsymbol{\Phi}\boldsymbol{w}\)</span> が観測値 <span class="math notranslate nohighlight">\(\boldsymbol{t}\)</span> に近くなるよう、<strong>二乗和誤差</strong></p>
 <div class="math notranslate nohighlight">
 \[
-    E_D({\bf w}) = \frac{1}{2}\sum^D_{n=1} \left( t_n- {\bf w}^T \boldsymbol{\phi}( x_n)  \right)^2
-    \]</div>
-</li>
-<li><p>二乗誤差をパラメータで微分し、勾配が0となる点を求める。</p>
+E(\boldsymbol{w})=\frac{1}{2}\sum_{n=1}^{N}
+\left(t_n-\boldsymbol{\phi}(x_n)^T\boldsymbol{w}\right)^2
+=\frac{1}{2}\|\boldsymbol{t}-\boldsymbol{\Phi}\boldsymbol{w}\|^2
+\]</div>
+<p>を最小にする。この方法を <strong>最小二乗法</strong> と呼ぶ。
+<span class="math notranslate nohighlight">\(1/2\)</span> は微分した式を簡潔にするための係数であり、誤差全体に正の定数を掛けても、最小にする重みは変わらない。</p>
+</section>
+<section id="id5">
+<h3><span class="section-number">6.2.2. </span>勾配を0にすると正規方程式が得られる<a class="headerlink" href="#id5" title="Link to this heading">#</a></h3>
+<p>誤差を展開すると</p>
 <div class="math notranslate nohighlight">
 \[
-    \nabla_\mathbf{w} E_D({\bf w}) = - \sum^D_{n=1} \left( t_n -{\bf w}^T \boldsymbol{\phi}(x_n) \right) \boldsymbol{\phi}(x_n) =0
-    \]</div>
-<p>このとき、二乗誤差の定義に<span class="math notranslate nohighlight">\(1/2\)</span>や<span class="math notranslate nohighlight">\(1/D\)</span>、<span class="math notranslate nohighlight">\(\beta\)</span>などの定数をかけても、勾配が0となる点は変わらないことに注意。</p>
-</li>
-<li><p>上の式を変形し、<span class="math notranslate nohighlight">\({\bf w}\)</span>について解くと、最尤推定を与えるパラメータ<span class="math notranslate nohighlight">\({\bf w}_{ML}\)</span>が得られる。</p>
+E(\boldsymbol{w})=\frac{1}{2}\boldsymbol{t}^T\boldsymbol{t}
+-\boldsymbol{w}^T\boldsymbol{\Phi}^T\boldsymbol{t}
++\frac{1}{2}\boldsymbol{w}^T\boldsymbol{\Phi}^T\boldsymbol{\Phi}\boldsymbol{w}
+\]</div>
+<p>となる。重みについて微分し、勾配が0となる条件を求めると</p>
 <div class="math notranslate nohighlight">
 \[
-    {\bf w}_{ML} = ( \boldsymbol{\Phi}^T\boldsymbol{\Phi}  )^{-1} \boldsymbol{\Phi}^T \boldsymbol{t}
-    \]</div>
-</li>
-</ol>
-<hr class="docutils" />
-<p>上の式を用いて、最尤推定を与えるパラメータ<span class="math notranslate nohighlight">\({\bf w}_{ML}\)</span>を求める関数を実装してみよう。</p>
-<p>次の１次元擬似データの回帰を考えてみる。</p>
+\nabla_{\boldsymbol{w}}E(\boldsymbol{w})
+=\boldsymbol{\Phi}^T\boldsymbol{\Phi}\boldsymbol{w}
+-\boldsymbol{\Phi}^T\boldsymbol{t}=\boldsymbol{0}
+\]</div>
+<p>を得る。したがって、解が満たすべき式は</p>
+<div class="math notranslate nohighlight">
+\[
+\boxed{\boldsymbol{\Phi}^T\boldsymbol{\Phi}\boldsymbol{w}
+=\boldsymbol{\Phi}^T\boldsymbol{t}}
+\]</div>
+<p>である。これを <strong>正規方程式</strong> と呼ぶ。</p>
+<p>二乗誤差のヘッセ行列は <span class="math notranslate nohighlight">\(\boldsymbol{\Phi}^T\boldsymbol{\Phi}\)</span> であり、任意のベクトル <span class="math notranslate nohighlight">\(\boldsymbol{v}\)</span> に対して
+<span class="math notranslate nohighlight">\(\boldsymbol{v}^T\boldsymbol{\Phi}^T\boldsymbol{\Phi}\boldsymbol{v}=\|\boldsymbol{\Phi}\boldsymbol{v}\|^2\geq 0\)</span> である。
+つまり誤差は凸な二次関数なので、この方程式を満たす重みは大域的な最小値を与える。</p>
+</section>
+<section id="id6">
+<h3><span class="section-number">6.2.3. </span>解は行列・ベクトルの演算で書ける<a class="headerlink" href="#id6" title="Link to this heading">#</a></h3>
+<p>計画行列の列が線形独立なら、<span class="math notranslate nohighlight">\(\boldsymbol{\Phi}^T\boldsymbol{\Phi}\)</span> は逆行列をもち、最小二乗解は一意に</p>
+<div class="math notranslate nohighlight">
+\[
+\boxed{\boldsymbol{w}_{\mathrm{LS}}
+=(\boldsymbol{\Phi}^T\boldsymbol{\Phi})^{-1}\boldsymbol{\Phi}^T\boldsymbol{t}}
+\]</div>
+<p>と求まる。ここで LS は least squares（最小二乗）を表す。
+<strong>重みを少しずつ動かして誤差を下げる反復的な最適化をしなくても、連立一次方程式を解けばよい</strong>。
+これが、この章で最も重要な点である。</p>
+<p>さらに、入力と基底関数を固定すると、<span class="math notranslate nohighlight">\(A=(\boldsymbol{\Phi}^T\boldsymbol{\Phi})^{-1}\boldsymbol{\Phi}^T\)</span> は固定された行列になる。
+したがって、重みは <span class="math notranslate nohighlight">\(\boldsymbol{w}_{\mathrm{LS}}=A\boldsymbol{t}\)</span>、新しい入力 <span class="math notranslate nohighlight">\(x^*\)</span> での予測は</p>
+<div class="math notranslate nohighlight">
+\[
+y(x^*,\boldsymbol{w}_{\mathrm{LS}})
+=\boldsymbol{\phi}(x^*)^TA\boldsymbol{t}
+\]</div>
+<p>となり、どちらも <strong>観測値 <span class="math notranslate nohighlight">\(\boldsymbol{t}\)</span> に対する線形演算</strong> として書ける。</p>
+<p>なお、列が線形独立でない場合、重みの解は一意でなく、上の逆行列は存在しない。
+その場合も最小二乗解は存在し、擬似逆行列 <span class="math notranslate nohighlight">\(\boldsymbol{\Phi}^{+}\)</span> を使った
+<span class="math notranslate nohighlight">\(\boldsymbol{w}=\boldsymbol{\Phi}^{+}\boldsymbol{t}\)</span> は、その中で重みのノルムが最小の解を与える。</p>
+</section>
+</section>
+<section id="id7">
+<h2><span class="section-number">6.3. </span>数値例: 3次多項式を当てはめる<a class="headerlink" href="#id7" title="Link to this heading">#</a></h2>
+<p>まず、<span class="math notranslate nohighlight">\(\sin x\)</span> に小さなノイズを加えた20個のデータを作る。
+ノイズは例題用のデータを作るためのものであり、先ほどの解の導出に分布の仮定は必要ない。</p>
 <div class="cell tag_hide-input docutils container">
-<details class="admonition hide above-input">
+<details class="hide above-input">
 <summary aria-label="Toggle hidden content">
-<p class="collapsed admonition-title">Show code cell source</p>
-<p class="expanded admonition-title">Hide code cell source</p>
+<span class="collapsed">Show code cell source</span>
+<span class="expanded">Hide code cell source</span>
 </summary>
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">matplotlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">pyplot</span> <span class="k">as</span> <span class="n">plt</span>
 
-<span class="c1">## データ点の生成</span>
+<span class="c1"># データ点の生成</span>
 <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="mi">1234</span><span class="p">)</span>
-<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="o">-</span><span class="mf">2.0</span><span class="p">,</span> <span class="mf">6.0</span><span class="p">,</span><span class="mi">1000</span><span class="p">)</span>
-<span class="n">beta</span> <span class="o">=</span> <span class="mf">1.e+2</span>
-<span class="n">xt</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span><span class="mf">4.0</span><span class="p">,</span><span class="mi">20</span><span class="p">)</span>
-<span class="n">yt</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">xt</span><span class="p">)</span> <span class="o">+</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span><span class="mf">1.0</span><span class="o">/</span><span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">beta</span><span class="p">))</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">xt</span><span class="p">))])</span>
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="o">-</span><span class="mf">2.0</span><span class="p">,</span> <span class="mf">6.0</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
+<span class="n">xt</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span>
+<span class="n">noise_std</span> <span class="o">=</span> <span class="mf">0.1</span>
+<span class="n">yt</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">xt</span><span class="p">)</span> <span class="o">+</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">noise_std</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="nb">len</span><span class="p">(</span><span class="n">xt</span><span class="p">))</span>
 
-<span class="n">fig</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span> <span class="o">=</span> <span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="mi">3</span><span class="p">))</span>
-<span class="n">axs</span> <span class="o">=</span> <span class="p">[</span><span class="n">fig</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="mi">111</span><span class="p">)]</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">xt</span><span class="p">,</span><span class="n">yt</span><span class="p">,</span><span class="n">label</span><span class="o">=</span><span class="s2">"Data"</span><span class="p">,</span><span class="n">color</span><span class="o">=</span><span class="s2">"k"</span><span class="p">,</span><span class="n">marker</span><span class="o">=</span><span class="s2">"x"</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"y"</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">xt</span><span class="p">,</span> <span class="n">yt</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Data&quot;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;k&quot;</span><span class="p">,</span> <span class="n">marker</span><span class="o">=</span><span class="s2">&quot;x&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">&quot;x&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">&quot;y&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">close</span><span class="p">()</span> 
+<span class="n">plt</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="n">fig</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </details>
 <div class="cell_output docutils container">
-<img alt="../_images/90f05e67783bc720d14fe142cf3283bb4725297f59dc41ab9c252544905d3841.png" src="../_images/90f05e67783bc720d14fe142cf3283bb4725297f59dc41ab9c252544905d3841.png" />
+<img alt="../_images/db46169566f74cf12a1377cb8b6b65f2570b6066f05d956337761d52275ef663.png" src="../_images/db46169566f74cf12a1377cb8b6b65f2570b6066f05d956337761d52275ef663.png" />
 </div>
 </div>
-<p>これを,numpyモジュールの多項式fit関数と、上の計画行列によって3次式で回帰してみると...</p>
+<p>3次多項式では、基底関数は <span class="math notranslate nohighlight">\((1,x,x^2,x^3)^T\)</span>、重みの数は <span class="math notranslate nohighlight">\(M=4\)</span> となる。
+計画行列を作り、正規方程式を解いた結果を NumPy の <code class="docutils literal notranslate"><span class="pre">np.polyfit</span></code> と比較しよう。</p>
+<p>式では逆行列を使ったが、実装では逆行列そのものを作る必要はない。
+<code class="docutils literal notranslate"><span class="pre">np.linalg.solve(B,</span> <span class="pre">c)</span></code> を使うと、連立一次方程式 <span class="math notranslate nohighlight">\(B\boldsymbol{w}=\boldsymbol{c}\)</span> を解ける。</p>
 <div class="cell tag_hide-input docutils container">
-<details class="admonition hide above-input">
+<details class="hide above-input">
 <summary aria-label="Toggle hidden content">
-<p class="collapsed admonition-title">Show code cell source</p>
-<p class="expanded admonition-title">Hide code cell source</p>
+<span class="collapsed">Show code cell source</span>
+<span class="expanded">Hide code cell source</span>
 </summary>
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">N</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">xt</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">p</span> <span class="o">=</span> <span class="mi">3</span>
 
-<span class="c1">##　多項式の次元を固定しておく</span>
-<span class="n">p</span><span class="o">=</span><span class="mi">3</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">phi</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">p</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">x</span><span class="o">**</span><span class="n">j</span> <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">p</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)])</span>
 
-<span class="c1">##numpyのfit</span>
-<span class="n">yp</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">poly1d</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">polyfit</span><span class="p">(</span><span class="n">xt</span><span class="p">,</span> <span class="n">yt</span><span class="p">,</span> <span class="n">p</span><span class="p">))(</span><span class="n">x</span><span class="p">)</span> 
+<span class="c1"># 各行がデータ点、各列が基底関数に対応する計画行列</span>
+<span class="n">Phi</span> <span class="o">=</span> <span class="n">phi</span><span class="p">(</span><span class="n">xt</span><span class="p">,</span> <span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">T</span>
+<span class="n">Phi_plot</span> <span class="o">=</span> <span class="n">phi</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">T</span>
 
-<span class="c1">## 計画行列を用いる方法</span>
-<span class="k">def</span><span class="w"> </span><span class="nf">phi</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">p</span><span class="p">):</span>
-    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span> <span class="n">x</span><span class="o">**</span><span class="n">i</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">p</span><span class="o">+</span><span class="mi">1</span><span class="p">)])</span>
-<span class="n">Phi</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">((</span><span class="n">N</span><span class="p">,</span><span class="n">p</span><span class="o">+</span><span class="mi">1</span><span class="p">))</span>
-<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">N</span><span class="p">):</span>
-    <span class="n">xn</span> <span class="o">=</span> <span class="n">xt</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
-    <span class="n">tmp</span> <span class="o">=</span> <span class="n">phi</span><span class="p">(</span><span class="n">xn</span><span class="p">,</span><span class="n">p</span><span class="p">)</span> 
-    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">p</span><span class="o">+</span><span class="mi">1</span><span class="p">):</span>
-        <span class="n">Phi</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="n">tmp</span><span class="p">[</span><span class="n">j</span><span class="p">]</span>
-<span class="n">S</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">inv</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">Phi</span><span class="o">.</span><span class="n">T</span><span class="p">,</span><span class="n">Phi</span><span class="p">))</span>
-<span class="n">wML</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">S</span><span class="p">,</span><span class="n">np</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">Phi</span><span class="o">.</span><span class="n">T</span><span class="p">,</span><span class="n">yt</span><span class="p">))</span>
-<span class="n">yD</span> <span class="o">=</span> <span class="p">[</span> <span class="n">np</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">wML</span><span class="p">,</span><span class="n">phi</span><span class="p">(</span><span class="n">xn</span><span class="p">,</span><span class="n">p</span><span class="p">))</span> <span class="k">for</span> <span class="n">xn</span> <span class="ow">in</span> <span class="n">x</span> <span class="p">]</span>
+<span class="c1"># 正規方程式 (Phi.T @ Phi) @ w = Phi.T @ yt を解く</span>
+<span class="n">w_ls</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">solve</span><span class="p">(</span><span class="n">Phi</span><span class="o">.</span><span class="n">T</span> <span class="o">@</span> <span class="n">Phi</span><span class="p">,</span> <span class="n">Phi</span><span class="o">.</span><span class="n">T</span> <span class="o">@</span> <span class="n">yt</span><span class="p">)</span>
+<span class="n">y_ls</span> <span class="o">=</span> <span class="n">Phi_plot</span> <span class="o">@</span> <span class="n">w_ls</span>
 
-<span class="c1">#図のplot</span>
-<span class="n">fig</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span> <span class="o">=</span> <span class="p">(</span><span class="mi">13</span><span class="p">,</span><span class="mi">4</span><span class="p">))</span>
-<span class="n">axs</span> <span class="o">=</span> <span class="p">[</span><span class="n">fig</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="mi">121</span><span class="p">),</span><span class="n">fig</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="mi">122</span><span class="p">)]</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">xt</span><span class="p">,</span><span class="n">yt</span><span class="p">,</span><span class="n">label</span><span class="o">=</span><span class="s2">"Data"</span><span class="p">,</span><span class="n">color</span><span class="o">=</span><span class="s2">"k"</span><span class="p">,</span><span class="n">marker</span><span class="o">=</span><span class="s2">"x"</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">yp</span><span class="p">,</span><span class="n">label</span><span class="o">=</span><span class="s2">"np.polyfit"</span><span class="p">,</span><span class="n">color</span><span class="o">=</span><span class="s2">"r"</span><span class="p">,</span><span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">yD</span><span class="p">,</span><span class="n">label</span><span class="o">=</span><span class="s2">"DMat"</span><span class="p">,</span><span class="n">linestyle</span><span class="o">=</span><span class="s2">"dotted"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"g"</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"y"</span><span class="p">)</span>
+<span class="c1"># NumPy の多項式回帰と比較（polyfit の係数は次数の高い順）</span>
+<span class="n">y_polyfit</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">poly1d</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">polyfit</span><span class="p">(</span><span class="n">xt</span><span class="p">,</span> <span class="n">yt</span><span class="p">,</span> <span class="n">p</span><span class="p">))(</span><span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;予測の最大絶対差:&quot;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">y_polyfit</span> <span class="o">-</span> <span class="n">y_ls</span><span class="p">)))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;予測は数値誤差の範囲で一致:&quot;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">y_polyfit</span><span class="p">,</span> <span class="n">y_ls</span><span class="p">))</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">axs</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">13</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">xt</span><span class="p">,</span> <span class="n">yt</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Data&quot;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;k&quot;</span><span class="p">,</span> <span class="n">marker</span><span class="o">=</span><span class="s2">&quot;x&quot;</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y_polyfit</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;np.polyfit&quot;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;r&quot;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y_ls</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Normal equations&quot;</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">&quot;dotted&quot;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;g&quot;</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">&quot;x&quot;</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">&quot;y&quot;</span><span class="p">)</span>
 <span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
 
-<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">np</span><span class="o">.</span><span class="n">log10</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">yp</span><span class="o">-</span><span class="n">yD</span><span class="p">)))</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"log10|y_np - y_DMat|"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">y_polyfit</span> <span class="o">-</span> <span class="n">y_ls</span><span class="p">))</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">&quot;x&quot;</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">&quot;Absolute difference&quot;</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">ticklabel_format</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="s2">&quot;y&quot;</span><span class="p">,</span> <span class="n">style</span><span class="o">=</span><span class="s2">&quot;sci&quot;</span><span class="p">,</span> <span class="n">scilimits</span><span class="o">=</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_yscale</span><span class="p">(</span><span class="s2">&quot;log&quot;</span><span class="p">)</span>
+<span class="n">fig</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">close</span><span class="p">()</span> 
+<span class="n">plt</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="n">fig</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </details>
 <div class="cell_output docutils container">
-<img alt="../_images/73643efe694b152c17231e18ae6c7efda098c8f946ea5d0cae762fcc706729c5.png" src="../_images/73643efe694b152c17231e18ae6c7efda098c8f946ea5d0cae762fcc706729c5.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>予測の最大絶対差: 5.755396159656812e-13
+予測は数値誤差の範囲で一致: True
+</pre></div>
+</div>
+<img alt="../_images/045cb7c04ec87c7c2fa85098a06b5fa5e122efa8e76aa6d7de13ad3b5066f1b8.png" src="../_images/045cb7c04ec87c7c2fa85098a06b5fa5e122efa8e76aa6d7de13ad3b5066f1b8.png" />
 </div>
 </div>
-<p>となり、ライブラリの出力と計画行列を用いた最尤推定の結果とがピッタリ(ざっくり14桁程度)一致していることがわかる。</p>
+<p>2つの方法の予測は数値誤差の範囲で一致している。
+ここまでの手順は、<strong>基底関数を選ぶ → 計画行列を作る → 正規方程式を解く → 予測する</strong>、という一本道である。</p>
+<section id="id8">
+<h3><span class="section-number">6.3.1. </span>数値計算とデータの規模に関する注意点<a class="headerlink" href="#id8" title="Link to this heading">#</a></h3>
+<p>数式上の解が存在することと、数値的に安定して計算できることは別である。
+高次の多項式などでは、<span class="math notranslate nohighlight">\(\boldsymbol{\Phi}^T\boldsymbol{\Phi}\)</span> を作ることで丸め誤差の影響が大きくなる場合がある。
+上では導出との対応を示すために正規方程式を解いたが、実用上は、計画行列を直接渡す
+<code class="docutils literal notranslate"><span class="pre">np.linalg.lstsq(Phi,</span> <span class="pre">yt,</span> <span class="pre">rcond=None)[0]</span></code> が適している。これは列が線形独立でない場合にも利用できる。</p>
+<p>また、計算の規模は <strong>データ数 <span class="math notranslate nohighlight">\(N\)</span> と重みの数 <span class="math notranslate nohighlight">\(M\)</span> の両方</strong> に依存する。
+計画行列は <span class="math notranslate nohighlight">\(N\times M\)</span>、正規方程式の係数行列 <span class="math notranslate nohighlight">\(\boldsymbol{\Phi}^T\boldsymbol{\Phi}\)</span> は <span class="math notranslate nohighlight">\(M\times M\)</span> である。
+通常の密行列計算では、前者の保存に <span class="math notranslate nohighlight">\(O(NM)\)</span>、後者の保存に <span class="math notranslate nohighlight">\(O(M^2)\)</span> のメモリが必要であり、
+積の計算には <span class="math notranslate nohighlight">\(O(NM^2)\)</span>、正規方程式を解くには <span class="math notranslate nohighlight">\(O(M^3)\)</span> の計算量がかかる。</p>
+<p>例えば、<span class="math notranslate nohighlight">\(N=10^6\)</span> でも3次多項式なら <span class="math notranslate nohighlight">\(M=4\)</span> なので、計画行列を倍精度で保存する容量は約32 MBであり、
+解く方程式の係数行列は <span class="math notranslate nohighlight">\(4\times4\)</span> にすぎない。データ数だけから <span class="math notranslate nohighlight">\(N\times N\)</span> 行列が必要になるわけではない。
+一方で、<span class="math notranslate nohighlight">\(N\)</span> や <span class="math notranslate nohighlight">\(M\)</span> が非常に大きい場合には、分割したデータを使う計算や、重みを逐次更新する最適化が有用になる。
+そのような方法は後の章で扱う。</p>
+</section>
+</section>
+<section id="id9">
+<h2><span class="section-number">6.4. </span>学習の振り返りのためのチェックリスト<a class="headerlink" href="#id9" title="Link to this heading">#</a></h2>
+<p>▢　「線形」が入力ではなく重みに関する性質であることを説明できる<br />
+▢　多項式回帰の基底関数と計画行列を書ける<br />
+▢　二乗誤差の勾配から正規方程式を導出できる<br />
+▢　最小二乗解を閉じた形で書き、逆行列が存在する条件を説明できる<br />
+▢　入力と基底関数を固定すると、重みと予測が観測値の線形演算になることを説明できる</p>
+<p>本編の目標はここまでである。以下は、正則化と確率的な見方につなぐための補足である。</p>
+</section>
 <section id="clubsuit-l2">
-<h3><span class="section-number">6.1.1. </span><span class="math notranslate nohighlight">\(\clubsuit\)</span> L2正則化項がある場合への拡張<a class="headerlink" href="#clubsuit-l2" title="Link to this heading">#</a></h3>
-<p>詳しくはニューラルネットワークや正則化の章で解説するが、一般に回帰問題においては、与えられたデータに対する過度な適合(過適合)とそれによる汎化性能(予測性能)の低下を防ぐために、正則化と呼ばれる手法が用いられる。今の場合も、データは背後にある関数にノイズを足して生成されているが、そのノイズを含んだデータに対して、完全に適合するようなモデルを作ると、ノイズまで含んだ関数を作ってしまうことになる。これは多くの場合、望ましくない。</p>
-<p>正則化とは、モデルの複雑さを制限することで、過適合を防ぐ手法である。
-なかでも、L2正則化は、パラメータの二乗和を小さくするように、最尤推定を行う手法であり、機械学習を始めとする多くの分野で用いられている。</p>
-<p>今まで、モデルとなる関数の良さを測る際は、二乗和誤差関数を用いていたが、これにL2正則化項と呼ばれる重みの二乗和を加えたものを用いる。</p>
+<h2><span class="section-number">6.5. </span><span class="math notranslate nohighlight">\(\clubsuit\)</span> 補足: L2正則化とベイズ的な解釈<a class="headerlink" href="#clubsuit-l2" title="Link to this heading">#</a></h2>
+<section id="l2">
+<h3><span class="section-number">6.5.1. </span>L2正則化を加えても閉じた形で解ける<a class="headerlink" href="#l2" title="Link to this heading">#</a></h3>
+<p>柔軟なモデルは、観測データの傾向だけでなく、ノイズにも適合してしまうことがある。
+このような <strong>過適合</strong> を抑える方法の一つが、重みの大きさに制約を加える <strong>正則化</strong> である。
+ここでは、二乗誤差に重みの二乗和を加える <strong>L2正則化</strong> を考える。</p>
 <div class="math notranslate nohighlight">
 \[
-\mathcal{L}(\mathbf{w}, \lambda) \equiv  \frac{1}{2}\sum^N_{n=1} \left( t_n- {\bf w}^T \boldsymbol{\phi}(x_n)  \right)^2 + \frac{\lambda}{2} {\bf w}^T{\bf w}
+\mathcal{L}(\boldsymbol{w})
+=\frac{1}{2}\|\boldsymbol{t}-\boldsymbol{\Phi}\boldsymbol{w}\|^2
++\frac{\lambda}{2}\|\boldsymbol{w}\|^2,
+\qquad \lambda\geq 0
 \]</div>
-<p>第二項がL2正則化項で、重みが大きければ大きいほど、対数尤度が小さく(誤差関数<span class="math notranslate nohighlight">\(\mathcal{L}\)</span>の値が大きく)なってしまうような尺度になっていることがわかる。
-ここで、<span class="math notranslate nohighlight">\(\lambda\)</span>は正則化の強さを決めるパラメータで、<span class="math notranslate nohighlight">\(\lambda\)</span>が大きいほど、正則化の制限の強さが増す。</p>
-<p>この式について、上と同様に勾配を計算し、しばらく計算してやると、最尤推定を与えるパラメータ<span class="math notranslate nohighlight">\({\bf w}\)</span>は</p>
+<p><span class="math notranslate nohighlight">\(\lambda\)</span> は正則化の強さを決める。大きくするほど、大きな重みに対するペナルティが強くなる。
+本編と同じく勾配を0にすると</p>
 <div class="math notranslate nohighlight">
 \[
-{\bf w}_{ML,L2} = (\lambda I + \boldsymbol{\Phi}^T\boldsymbol{\Phi}  )^{-1} \boldsymbol{\Phi}^T \boldsymbol{\mathrm{t}}
+\nabla_{\boldsymbol{w}}\mathcal{L}
+=\boldsymbol{\Phi}^T\boldsymbol{\Phi}\boldsymbol{w}
+-\boldsymbol{\Phi}^T\boldsymbol{t}+\lambda\boldsymbol{w}=\boldsymbol{0}
 \]</div>
-<p>となり、計画行列に<span class="math notranslate nohighlight">\(\lambda \times\)</span>(単位行列)を足した形となる。</p>
-<p>対数尤度が<span class="math notranslate nohighlight">\(|w|^2\)</span>に比例することから実はほとんど自明なのだが、あとで示すように「L2正則化を課すこと」は、
-「パラメータの事前分布にガウス分布を仮定すること」と等価である。</p>
+<p>なので、<strong>リッジ回帰 (ridge regression)</strong> の解は</p>
+<div class="math notranslate nohighlight">
+\[
+\boxed{\boldsymbol{w}_{\mathrm{ridge}}
+=(\boldsymbol{\Phi}^T\boldsymbol{\Phi}+\lambda I_M)^{-1}\boldsymbol{\Phi}^T\boldsymbol{t}}
+\]</div>
+<p>となる。<span class="math notranslate nohighlight">\(I_M\)</span> は <span class="math notranslate nohighlight">\(M\times M\)</span> の単位行列である。
+計画行列そのものではなく、<strong>正規方程式の係数行列に <span class="math notranslate nohighlight">\(\lambda I_M\)</span> を加える</strong>形になっている。
+<span class="math notranslate nohighlight">\(\lambda&gt;0\)</span> なら、この行列は正定値となり、計画行列の列が線形独立でなくても解は一意に定まる。</p>
+<p>ここでは式を簡潔にするため、切片 <span class="math notranslate nohighlight">\(w_0\)</span> も含めて正則化している。
+実用上は切片を正則化から除くことも多い。また、重みの大きさは基底関数の尺度に依存するため、尺度の調整も重要である。</p>
+<p>先ほどの数値例で、正則化の強さを <span class="math notranslate nohighlight">\(\lambda=0.01\)</span> とした重みを求めておく。
+後で、同じ解が確率的な見方からも得られることを確認する。</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">lambda_reg</span> <span class="o">=</span> <span class="mf">0.01</span>
+<span class="n">I</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">eye</span><span class="p">(</span><span class="n">Phi</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
+<span class="n">w_ridge</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">solve</span><span class="p">(</span><span class="n">Phi</span><span class="o">.</span><span class="n">T</span> <span class="o">@</span> <span class="n">Phi</span> <span class="o">+</span> <span class="n">lambda_reg</span> <span class="o">*</span> <span class="n">I</span><span class="p">,</span> <span class="n">Phi</span><span class="o">.</span><span class="n">T</span> <span class="o">@</span> <span class="n">yt</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;最小二乗解:&quot;</span><span class="p">,</span> <span class="n">w_ls</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;L2正則化した解:&quot;</span><span class="p">,</span> <span class="n">w_ridge</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>最小二乗解: [-0.06551665  1.5137831  -0.62578317  0.04955015]
+L2正則化した解: [-0.04730923  1.46315781 -0.5966381   0.04501009]
+</pre></div>
+</div>
+</div>
+</div>
 </section>
-<section id="id3">
-<h3><span class="section-number">6.1.2. </span>データの規模に関する注意点<a class="headerlink" href="#id3" title="Link to this heading">#</a></h3>
-<p>上では、線形回帰の最適なパラメータは閉じた形で求められることを紹介した。</p>
-<p>これは、最適解を得る指針が明確であるというメリットの反面、データのサイズが大きくなるにつれてデメリットが生じる。</p>
-<p>まずデータ数<span class="math notranslate nohighlight">\(N\)</span>が大きくなれば、数値計算上のボトルネックは行列に対する演算となる。
-例えば<span class="math notranslate nohighlight">\(N=10^6\)</span>とすると、正方行列の行列要素を倍精度(Float64)の浮動小数点で保持しようとすると、
-変数だけで<span class="math notranslate nohighlight">\((10^6)^2 \times 8 = 8 \times 10^{12}\)</span>バイトとなり、約8TBとなる。
-これは、明らかに一般的なPCのメモリや記憶容量のサイズを超えている。</p>
-<p>また、一般に主要な行列演算は、計算量が<span class="math notranslate nohighlight">\(O(N^2)\)</span>や<span class="math notranslate nohighlight">\(O(N^3)\)</span>となるため、データ数が大きくなると、計算量が膨大になり現実的な時間で計算が終わらなくなる。</p>
-<p>このような理由から、データ数が大きくなると、線形回帰のような閉じた形で解けるモデルでも、
-逐次パラメータを更新し、最適解を探索するような手法が必要となる。</p>
-<p>機械学習のパラメータ最適化などは、このような逐次的な手法が用いられることが多く、詳しくは後の章で説明する。</p>
+<section id="id10">
+<h3><span class="section-number">6.5.2. </span>準備: ガウス雑音のもとでは最小二乗法は最尤推定になる<a class="headerlink" href="#id10" title="Link to this heading">#</a></h3>
+<p>ここで、観測値について確率モデルを導入する。</p>
+<p>各観測値が、予測に独立なガウス雑音を加えたものだと仮定する。</p>
+<div class="math notranslate nohighlight">
+\[
+t_n=\boldsymbol{\phi}(x_n)^T\boldsymbol{w}+\epsilon_n,
+\qquad \epsilon_n\sim\mathcal{N}(0,\beta^{-1})
+\]</div>
+<p><span class="math notranslate nohighlight">\(\beta&gt;0\)</span> は雑音の分散の逆数で、<strong>精度</strong> と呼ばれる。入力を固定して条件の表記を省略すると、尤度は</p>
+<div class="math notranslate nohighlight">
+\[
+p(\boldsymbol{t}\mid\boldsymbol{w},\beta)
+=\prod_{n=1}^{N}\mathcal{N}(t_n\mid\boldsymbol{\phi}(x_n)^T\boldsymbol{w},\beta^{-1})
+\]</div>
+<p>となり、その対数は</p>
+<div class="math notranslate nohighlight">
+\[
+\ln p(\boldsymbol{t}\mid\boldsymbol{w},\beta)
+=\frac{N}{2}\ln\beta-\frac{N}{2}\ln(2\pi)-\beta E(\boldsymbol{w})
+\]</div>
+<p>である。<span class="math notranslate nohighlight">\(\beta\)</span> を固定すると、前の2項は重みに依存しないので、<strong>尤度を最大にすることは二乗誤差を最小にすることと等価</strong>になる。
+したがって、本編の最小二乗解は、この確率モデルのもとでは <strong>最尤推定 (maximum likelihood; ML)</strong> とも解釈できる。
+最小二乗法そのものには、ガウス雑音の仮定は必要ない。</p>
 </section>
+<section id="mapl2">
+<h3><span class="section-number">6.5.3. </span>ガウス事前分布によるMAP推定とL2正則化<a class="headerlink" href="#mapl2" title="Link to this heading">#</a></h3>
+<p>次に、重み自体にも確率分布を考える。
+データを見る前の重みに関する仮定を <strong>事前分布</strong> と呼び、ここでは平均0のガウス分布</p>
+<div class="math notranslate nohighlight">
+\[
+p(\boldsymbol{w}\mid\alpha)
+=\mathcal{N}(\boldsymbol{w}\mid\boldsymbol{0},\alpha^{-1}I_M),
+\qquad \alpha&gt;0
+\]</div>
+<p>を用いる。<span class="math notranslate nohighlight">\(\alpha\)</span> が大きいほど、重みが0付近にあることを強く仮定する。
+ベイズの定理により、データを観測した後の <strong>事後分布</strong> は</p>
+<div class="math notranslate nohighlight">
+\[
+p(\boldsymbol{w}\mid\boldsymbol{t},\alpha,\beta)
+\propto p(\boldsymbol{t}\mid\boldsymbol{w},\beta)\,p(\boldsymbol{w}\mid\alpha)
+\]</div>
+<p>となる。対数を取ると、重みに依存しない項を <span class="math notranslate nohighlight">\(\mathrm{const.}\)</span> にまとめて</p>
+<div class="math notranslate nohighlight">
+\[
+\ln p(\boldsymbol{w}\mid\boldsymbol{t},\alpha,\beta)
+=-\frac{\beta}{2}\|\boldsymbol{t}-\boldsymbol{\Phi}\boldsymbol{w}\|^2
+-\frac{\alpha}{2}\|\boldsymbol{w}\|^2+\mathrm{const.}
+\]</div>
+<p>と書ける。この事後分布を最大にする重みを求めることを <strong>最大事後確率推定 (maximum a posteriori; MAP)</strong> と呼ぶ。
+上式の符号を反転し、正の定数 <span class="math notranslate nohighlight">\(\beta\)</span> で割ると、最小化する目的関数は</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{1}{2}\|\boldsymbol{t}-\boldsymbol{\Phi}\boldsymbol{w}\|^2
++\frac{\alpha}{2\beta}\|\boldsymbol{w}\|^2
+\]</div>
+<p>となる。これは <span class="math notranslate nohighlight">\(\lambda=\alpha/\beta\)</span> としたL2正則化の目的関数そのものである。したがって、</p>
+<div class="math notranslate nohighlight">
+\[
+\boxed{\boldsymbol{w}_{\mathrm{MAP}}=\boldsymbol{w}_{\mathrm{ridge}},
+\qquad \lambda=\frac{\alpha}{\beta}}
+\]</div>
+<p>という関係を得る。<strong>独立なガウス雑音と平均0・等方的なガウス事前分布のもとで、MAP推定はL2正則化と一致する</strong>。
+これは重みの点推定についての対応である。ベイズ的な取り扱いでは、さらに重みの分布の広がりも扱う。</p>
+<p>なお、<span class="math notranslate nohighlight">\(\lambda=\alpha/\beta\)</span> は、二乗誤差を本章のように <span class="math notranslate nohighlight">\(1/2\)</span> 倍の「和」で定義した場合の関係である。
+誤差項だけを <span class="math notranslate nohighlight">\(N\)</span> で割って「平均」にする流儀では、同じMAP推定に対応する正則化係数も <span class="math notranslate nohighlight">\(\alpha/(N\beta)\)</span> となる。</p>
 </section>
-<section id="clubsuit">
-<h2><span class="section-number">6.2. </span><span class="math notranslate nohighlight">\(\clubsuit\)</span> ベイズ線形回帰<a class="headerlink" href="#clubsuit" title="Link to this heading">#</a></h2>
-<p>次に、パラメータ<span class="math notranslate nohighlight">\({\bf w}\)</span>をベイズ的に取り扱う事を考える。
-このノートでいう&quot;ベイズ的&quot;とはせいぜい「パラメータを点推定する立場より有限の幅をもつ確率分布としてパラメータを考える」という程度の意味である。</p>
-<p>パラメータ<span class="math notranslate nohighlight">\({\bf w}\)</span>が、平均<span class="math notranslate nohighlight">\(\boldsymbol{\mu}_w\)</span>,共分散<span class="math notranslate nohighlight">\(\boldsymbol{\Sigma}_w\)</span>で指定される多次元の正規分布に従うと仮定する:</p>
+<section id="id11">
+<h3><span class="section-number">6.5.4. </span>さらに: 重みの事後分布と予測の不確かさ<a class="headerlink" href="#id11" title="Link to this heading">#</a></h3>
+<p>今のモデルでは、事後分布もガウス分布になり、平均と共分散を閉じた形で書ける。
+対数事後分布を重みについて平方完成すると</p>
 <div class="math notranslate nohighlight">
 \[
-{\bf w} \sim \mathcal{N}(\boldsymbol{\mu}_w,\boldsymbol{\Sigma}_w)
+p(\boldsymbol{w}\mid\boldsymbol{t},\alpha,\beta)
+=\mathcal{N}(\boldsymbol{w}\mid\boldsymbol{\mu},\boldsymbol{\Sigma}),
+\qquad
+\boldsymbol{\Sigma}=(\alpha I_M+\beta\boldsymbol{\Phi}^T\boldsymbol{\Phi})^{-1},
+\qquad
+\boldsymbol{\mu}=\beta\boldsymbol{\Sigma}\boldsymbol{\Phi}^T\boldsymbol{t}
 \]</div>
-<p>このとき、データ点<span class="math notranslate nohighlight">\(t\)</span>が観測されたときのパラメータの事後分布は<span class="math notranslate nohighlight">\(p({\bf w}|\boldsymbol{\mathcal{t}}) = \mathcal{N}(\tilde{\boldsymbol{\mu}},\tilde{\boldsymbol{\Sigma}})\)</span>で与えられる。</p>
-<p>ここで事後分布の平均および共分散は以下のとおりである:</p>
-<div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align*}
-\tilde{\boldsymbol{\Sigma}}^{-1} &amp; =\boldsymbol{\Sigma}^{-1}+\beta\boldsymbol{\Phi}^T \boldsymbol{\Phi}, \\
-\tilde{\boldsymbol{\mu} } &amp; = \tilde{\boldsymbol{\Sigma}} (\boldsymbol{\Sigma}^{-1} \boldsymbol{\mu} + \beta \boldsymbol{\Phi}^T \boldsymbol{\mathcal{t}})
-\end{align*}
-\end{split}\]</div>
-<p>この式の導出は、3章末尾に紹介した、多次元正規分布のベイズの定理の節にある式を用いれば良い。
-具体的には、観測点<span class="math notranslate nohighlight">\(\boldsymbol{t}\)</span>が、<span class="math notranslate nohighlight">\(\boldsymbol{w}\)</span>に条件付けられた多次元正規分布に従うことと、</p>
+<p>を得る。ガウス分布では平均と最頻値が一致するので、<span class="math notranslate nohighlight">\(\boldsymbol{\mu}=\boldsymbol{w}_{\mathrm{MAP}}\)</span> である。
+L2正則化が与えるのはこの点推定であり、<strong>共分散 <span class="math notranslate nohighlight">\(\boldsymbol{\Sigma}\)</span> を求めることまでL2正則化と同じ、というわけではない</strong>。</p>
+<p>より一般に、事前分布を <span class="math notranslate nohighlight">\(\mathcal{N}(\boldsymbol{\mu}_0,\boldsymbol{\Sigma}_0)\)</span> とすれば、
+事後分布の共分散と平均は</p>
 <div class="math notranslate nohighlight">
 \[
-p(\boldsymbol{\mathrm{t}}|\boldsymbol{w}) = \mathcal{N}(\boldsymbol{\mathrm{t}}|\boldsymbol{\Phi} \boldsymbol{w}, \beta^{-1} I)
+\boldsymbol{\Sigma}^{-1}=\boldsymbol{\Sigma}_0^{-1}+\beta\boldsymbol{\Phi}^T\boldsymbol{\Phi},
+\qquad
+\boldsymbol{\mu}=\boldsymbol{\Sigma}
+\left(\boldsymbol{\Sigma}_0^{-1}\boldsymbol{\mu}_0+\beta\boldsymbol{\Phi}^T\boldsymbol{t}\right)
 \]</div>
-<p>下記の式(３章)を見比べてやればよい。</p>
-<div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align*}
-p(\mathbf{x}) &amp;= \mathcal{N}(\mathbf{x}| \boldsymbol{\mu}, \Lambda^{-1}) \\
-p(\mathbf{y} | \mathbf{x}) &amp;= \mathcal{N}(\mathbf{y}| A \mathbf{x} + \mathbf{b}, L^{-1})
-\end{align*}
-\end{split}\]</div>
-<p>いま</p>
-<div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align*}
-\mathbf{x} &amp; \rightarrow \boldsymbol{w}, \\
-\mathbf{y} &amp; \rightarrow \boldsymbol{t}, \\
-\boldsymbol{\mu} &amp; \rightarrow \boldsymbol{\mu}_w, \\
-\Lambda &amp; \rightarrow \boldsymbol{\Sigma}_w^{-1}, \\
-A &amp; \rightarrow \boldsymbol{\Phi}, \\
-\mathbf{b} &amp; \rightarrow 0, \\
-L &amp; \rightarrow \beta I
-\end{align*}
-\end{split}\]</div>
-<p>と対応させれば良い。</p>
-<p>ここで簡単のため事前分布をさらに簡略化しよう。
-事前分布の平均<span class="math notranslate nohighlight">\(\boldsymbol{\mu}_w\)</span>が<span class="math notranslate nohighlight">\(0\)</span>(ベクトル)かつ、パラメータの事前分布の共分散が対角的(独立な分散をもつ)でなおかつ値が同じ,つまり、上の<span class="math notranslate nohighlight">\(\boldsymbol{\Sigma}_w=\alpha^{-1}I\)</span>とかける場合を考える。</p>
-<p>このとき、事後分布の平均および共分散は以下のように簡略化される:</p>
-<div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align*}
-\tilde{\boldsymbol{\Sigma}}^{-1} &amp;= \alpha I +\beta\boldsymbol{\Phi}^T \boldsymbol{\Phi} \\
-\tilde{\boldsymbol{\mu}} &amp; =  \beta \tilde{\boldsymbol{\Sigma}} \boldsymbol{\Phi}^T \boldsymbol{t}
-\end{align*}
-\end{split}\]</div>
-<p>この条件のもとで <strong>対数事後確率(log posterior)</strong> と呼ばれる量は、対数尤度と対数事前分布の和として、</p>
+<p>となる。先ほどの式は <span class="math notranslate nohighlight">\(\boldsymbol{\mu}_0=\boldsymbol{0}\)</span>、<span class="math notranslate nohighlight">\(\boldsymbol{\Sigma}_0=\alpha^{-1}I_M\)</span> とした場合である。</p>
+<p>未知の入力 <span class="math notranslate nohighlight">\(x^*\)</span> における新しい観測値 <span class="math notranslate nohighlight">\(t^*\)</span> を予測するときは、重みの事後分布について平均を取る。</p>
 <div class="math notranslate nohighlight">
 \[
-\ln p({\bf w}|\boldsymbol{\mathrm{t}}) = -\frac{\beta}{2}\sum^N_{n=1} \left(t_n - {\bf w}^T \phi(x_n) \right)^2 -\frac{\alpha}{2} {\bf w}^T{\bf w} +  \text{const.}
+p(t^*\mid x^*,\boldsymbol{t},\alpha,\beta)
+=\int p(t^*\mid x^*,\boldsymbol{w},\beta)
+\,p(\boldsymbol{w}\mid\boldsymbol{t},\alpha,\beta)\,d\boldsymbol{w}
 \]</div>
-<p>となる。</p>
-<p>右辺の2項は、二乗誤差とL2正則化項に対応していることがわかる(最後の項は定数なので最大化/最小化とは関係ない)。したがって、正規分布で与えられる事前分布のもとでパラメータ<span class="math notranslate nohighlight">\({\bf w}\)</span>の事後分布を最大化すること、言い換えると観測値を考慮に入れた事後分布の平均・共分散行列の推定は、L2正則化項がある場合の誤差関数の最小化と等価であることがわかる。</p>
-<aside class="margin sidebar">
-<p class="sidebar-title"></p>
-<p><strong>性質の良い</strong>とは、<strong>共役事前分布</strong>と呼ばれるように、事後分布が同じ形の確率分布になるような事前分布のことである。</p>
-</aside>
-<p>実用上は<span class="math notranslate nohighlight">\({\bf w}\)</span>の分布を考えたあと、それを予測値の分布として伝播させる必要がある。
-一般に予測分布を評価する際は、サンプリング法などが必要になるが、ガウス分布などの<strong>性質の良い</strong>確率分布を用いる場合は、事後分布が閉じた形で書き下すことができる(今の場合、ガウス分布となる)ため、事後分布に従う乱数などの生成は比較的容易となる。</p>
-<p>未知の点<span class="math notranslate nohighlight">\(x^*\)</span>での値を<span class="math notranslate nohighlight">\(t^*\)</span>と書くことにすると、</p>
+<p>この積分も解析的に求まり、予測分布は</p>
 <div class="math notranslate nohighlight">
 \[
-p(t^*|\boldsymbol{\mathrm{t}},\alpha,\beta) =
-\int p(t|{\bf w},\beta) p({\bf w}|\boldsymbol{\mathrm{t}},\alpha,\beta) d{\bf w}
+p(t^*\mid x^*,\boldsymbol{t},\alpha,\beta)
+=\mathcal{N}\!\left(t^*\mid
+\boldsymbol{\phi}(x^*)^T\boldsymbol{\mu},\sigma_{\mathrm{pred}}^2(x^*)\right),
+\qquad
+\sigma_{\mathrm{pred}}^2(x^*)
+=\underbrace{\beta^{-1}}_{\text{観測の雑音}}
++\underbrace{\boldsymbol{\phi}(x^*)^T\boldsymbol{\Sigma}\boldsymbol{\phi}(x^*)}_{\text{重みの不確かさ}}
 \]</div>
-<p>今の場合、ガウス分布の性質から、予測分布は以下で与えられる</p>
-<div class="math notranslate nohighlight">
-\[
-p(t^*|x,\boldsymbol{\mathrm{t}},\alpha,\beta) = \mathcal{N}(t^*|\tilde{\boldsymbol{\mu}}^T\boldsymbol{\phi}(x),\sigma^2_N(x))
-\]</div>
-<p>ここで、予測分布の分散は</p>
-<div class="math notranslate nohighlight">
-\[
-\sigma^2_N(x)= \frac{1}{\beta}+\boldsymbol{\phi}(x)^T \tilde{\boldsymbol{\Sigma}}\boldsymbol{\phi}(x) 
-\]</div>
+<p>となる。雑音を含まない回帰関数 <span class="math notranslate nohighlight">\(y(x^*,\boldsymbol{w})\)</span> 自体の分散なら、右辺の第2項だけになる。</p>
+<p>先ほどのデータで、予測分布を描いてみよう。
+ここではデータ生成時の雑音の標準偏差を既知として <span class="math notranslate nohighlight">\(\beta=1/\texttt{noise\_std}^2\)</span> を使い、
+<span class="math notranslate nohighlight">\(\alpha=\lambda\beta\)</span> と設定する。これにより、事後平均と先ほどのリッジ回帰の重みが一致することも確認できる。</p>
 <div class="cell tag_hide-input docutils container">
-<details class="admonition hide above-input">
+<details class="hide above-input">
 <summary aria-label="Toggle hidden content">
-<p class="collapsed admonition-title">Show code cell source</p>
-<p class="expanded admonition-title">Hide code cell source</p>
+<span class="collapsed">Show code cell source</span>
+<span class="expanded">Hide code cell source</span>
 </summary>
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">## alpha(事前分布の精度=分散の逆数)は決め打ちとする</span>
-<span class="n">alpha</span> <span class="o">=</span> <span class="mf">1.e-5</span> <span class="c1">#精度が小さい=分散が大きい=パラメータの事前知識が"弱い"</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">beta</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="n">noise_std</span><span class="o">**</span><span class="mi">2</span>
+<span class="n">alpha</span> <span class="o">=</span> <span class="n">lambda_reg</span> <span class="o">*</span> <span class="n">beta</span>
 
-<span class="c1">## wの事後分布の計算</span>
-<span class="n">I</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">diag</span><span class="p">([</span><span class="mf">1.0</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">p</span><span class="o">+</span><span class="mi">1</span><span class="p">)])</span>
-<span class="n">Sigma</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">inv</span><span class="p">(</span> <span class="n">alpha</span> <span class="o">*</span> <span class="n">I</span> <span class="o">+</span> <span class="n">beta</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">Phi</span><span class="o">.</span><span class="n">T</span><span class="p">,</span> <span class="n">Phi</span><span class="p">)</span> <span class="p">)</span>
-<span class="n">mu</span> <span class="o">=</span> <span class="n">beta</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">Sigma</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">Phi</span><span class="o">.</span><span class="n">T</span><span class="p">,</span><span class="n">yt</span><span class="p">))</span>
+<span class="c1"># 重みの事後分布の平均と共分散</span>
+<span class="n">precision</span> <span class="o">=</span> <span class="n">alpha</span> <span class="o">*</span> <span class="n">I</span> <span class="o">+</span> <span class="n">beta</span> <span class="o">*</span> <span class="p">(</span><span class="n">Phi</span><span class="o">.</span><span class="n">T</span> <span class="o">@</span> <span class="n">Phi</span><span class="p">)</span>
+<span class="n">Sigma</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">solve</span><span class="p">(</span><span class="n">precision</span><span class="p">,</span> <span class="n">I</span><span class="p">)</span>
+<span class="n">mu</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">solve</span><span class="p">(</span><span class="n">precision</span><span class="p">,</span> <span class="n">beta</span> <span class="o">*</span> <span class="p">(</span><span class="n">Phi</span><span class="o">.</span><span class="n">T</span> <span class="o">@</span> <span class="n">yt</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;事後平均（MAP）とリッジ回帰の重みは一致:&quot;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">mu</span><span class="p">,</span> <span class="n">w_ridge</span><span class="p">))</span>
 
-<span class="c1">## 予測値(その分散)のリストを作成</span>
-<span class="n">y_BLR</span> <span class="o">=</span> <span class="p">[]</span>
-<span class="k">for</span> <span class="n">tx</span> <span class="ow">in</span> <span class="n">x</span> <span class="p">:</span>
-    <span class="n">tmp</span> <span class="o">=</span> <span class="n">phi</span><span class="p">(</span><span class="n">tx</span><span class="p">,</span><span class="n">p</span><span class="p">)</span>
-    <span class="n">mu_p</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">mu</span><span class="p">,</span><span class="n">tmp</span><span class="p">)</span>    
-    <span class="n">term1</span> <span class="o">=</span> <span class="mf">1.0</span><span class="o">/</span><span class="n">beta</span>
-    <span class="n">term2</span> <span class="o">=</span>  <span class="n">np</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">tmp</span><span class="p">,</span><span class="n">np</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">Sigma</span><span class="p">,</span><span class="n">tmp</span><span class="p">))</span>
-    <span class="n">sigma_p</span> <span class="o">=</span> <span class="n">term1</span> <span class="o">+</span> <span class="n">term2</span> 
-    <span class="c1">#print("term1", term1, "term2", term2)</span>
-    <span class="n">y_BLR</span> <span class="o">+=</span> <span class="p">[</span> <span class="p">[</span><span class="n">mu_p</span><span class="p">,</span> <span class="n">sigma_p</span><span class="p">]</span> <span class="p">]</span>
-<span class="n">y_BLR</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">y_BLR</span><span class="p">)</span><span class="o">.</span><span class="n">T</span>
+<span class="c1"># 新しい観測値の予測分布（観測雑音も含む）</span>
+<span class="n">y_mean</span> <span class="o">=</span> <span class="n">Phi_plot</span> <span class="o">@</span> <span class="n">mu</span>
+<span class="n">variance_weights</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">((</span><span class="n">Phi_plot</span> <span class="o">@</span> <span class="n">Sigma</span><span class="p">)</span> <span class="o">*</span> <span class="n">Phi_plot</span><span class="p">,</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">variance_pred</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="n">beta</span> <span class="o">+</span> <span class="n">variance_weights</span>
+<span class="n">std_pred</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">variance_pred</span><span class="p">)</span>
 
-<span class="c1">## plot</span>
-<span class="n">fig</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span> <span class="o">=</span> <span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="mi">4</span><span class="p">))</span>
-<span class="n">axs</span> <span class="o">=</span> <span class="p">[</span><span class="n">fig</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="mi">111</span><span class="p">)]</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">xt</span><span class="p">,</span><span class="n">yt</span><span class="p">,</span><span class="n">label</span><span class="o">=</span><span class="s2">"Data"</span><span class="p">,</span><span class="n">color</span><span class="o">=</span><span class="s2">"k"</span><span class="p">,</span><span class="n">marker</span><span class="o">=</span><span class="s2">"x"</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">yD</span><span class="p">,</span><span class="n">label</span><span class="o">=</span><span class="s2">"Maximum Likelihood"</span><span class="p">,</span><span class="n">linestyle</span><span class="o">=</span><span class="s2">"dotted"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"red"</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y_BLR</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span><span class="n">label</span><span class="o">=</span><span class="s2">"Mean"</span><span class="p">,</span><span class="n">linestyle</span><span class="o">=</span><span class="s2">"dashed"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"blue"</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">fill_between</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y_BLR</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">+</span><span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">y_BLR</span><span class="p">[</span><span class="mi">1</span><span class="p">]),</span><span class="n">y_BLR</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">-</span><span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">y_BLR</span><span class="p">[</span><span class="mi">1</span><span class="p">]),</span><span class="n">label</span><span class="o">=</span><span class="s2">"1sigma"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"blue"</span><span class="p">,</span><span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">fill_between</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y_BLR</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">+</span><span class="mi">3</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">y_BLR</span><span class="p">[</span><span class="mi">1</span><span class="p">]),</span><span class="n">y_BLR</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">-</span><span class="mi">3</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">y_BLR</span><span class="p">[</span><span class="mi">1</span><span class="p">]),</span><span class="n">label</span><span class="o">=</span><span class="s2">"3sigma"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span><span class="n">alpha</span><span class="o">=</span><span class="mf">0.3</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">xt</span><span class="p">,</span> <span class="n">yt</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Data&quot;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;k&quot;</span><span class="p">,</span> <span class="n">marker</span><span class="o">=</span><span class="s2">&quot;x&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y_ls</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Least squares&quot;</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">&quot;dotted&quot;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;red&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y_mean</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Posterior mean / Ridge&quot;</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">&quot;dashed&quot;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;blue&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">fill_between</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y_mean</span> <span class="o">-</span> <span class="mi">3</span> <span class="o">*</span> <span class="n">std_pred</span><span class="p">,</span> <span class="n">y_mean</span> <span class="o">+</span> <span class="mi">3</span> <span class="o">*</span> <span class="n">std_pred</span><span class="p">,</span>
+                <span class="n">label</span><span class="o">=</span><span class="s2">&quot;3 sigma (predictive)&quot;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;gray&quot;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.3</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">fill_between</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y_mean</span> <span class="o">-</span> <span class="n">std_pred</span><span class="p">,</span> <span class="n">y_mean</span> <span class="o">+</span> <span class="n">std_pred</span><span class="p">,</span>
+                <span class="n">label</span><span class="o">=</span><span class="s2">&quot;1 sigma (predictive)&quot;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;blue&quot;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.4</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">&quot;x&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">&quot;y&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">fig</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">close</span><span class="p">()</span> 
+<span class="n">plt</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="n">fig</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </details>
 <div class="cell_output docutils container">
-<img alt="../_images/628d0a2150ec70313f1b0cd9ecbf46c792d7559954676d5949bb7c5c1d2ee79c.png" src="../_images/628d0a2150ec70313f1b0cd9ecbf46c792d7559954676d5949bb7c5c1d2ee79c.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>事後平均（MAP）とリッジ回帰の重みは一致: True
+</pre></div>
+</div>
+<img alt="../_images/03dd73d9f59272980e35049b4ad132e1d5c16afd56fa8857b5ecfc9970c7cb00.png" src="../_images/03dd73d9f59272980e35049b4ad132e1d5c16afd56fa8857b5ecfc9970c7cb00.png" />
 </div>
 </div>
-<p>パラメータの広がりが予測に伝搬され、データが無いところで予測が不確かになっていることが見て取れる。</p>
-<p>注) 上では、データの精度<span class="math notranslate nohighlight">\(\beta\)</span>(分散の逆数)や、パラメータ<span class="math notranslate nohighlight">\({\bf w}\)</span>の事前分布の精度<span class="math notranslate nohighlight">\(\alpha\)</span>を既知としたが、実際には、<span class="math notranslate nohighlight">\(\beta\)</span>そのものがわからなかったり、<span class="math notranslate nohighlight">\(\alpha\)</span>についての事前情報がない場合もある。</p>
+<p>この例では、データのある範囲から離れると予測分布の幅が広がる。
+重みの不確かさが予測に伝わっていることが見て取れる。
+ただし、この幅は、選んだ基底関数や雑音・事前分布の仮定のもとで評価したものである。</p>
+<p>ここでは <span class="math notranslate nohighlight">\(\alpha\)</span> と <span class="math notranslate nohighlight">\(\beta\)</span> を固定したが、実際には雑音の分散が未知の場合もある。
+これらの値や正則化の強さをどう決めるかは、モデルの評価・選択につながる別の課題となる。</p>
+<p>補足の要点は、<strong>L2正則化による点推定は、ガウス事前分布を使うMAP推定と対応する</strong>こと、
+そして <strong>事後分布を用いると予測の不確かさまで扱える</strong>ことである。</p>
 </section>
-<section id="id4">
-<h2><span class="section-number">6.3. </span>学習の振り返りのためのチェックリスト<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<p>▢ 　多項式回帰を説明できる<br />
-▢ 　線形回帰を説明できる<br />
-▢ 　線形回帰のパラメータの最尤推定の式を導出できる</p>
 </section>
 </section>
 
@@ -828,20 +923,31 @@ p(t^*|x,\boldsymbol{\mathrm{t}},\alpha,\beta) = \mathcal{N}(t^*|\tilde{\boldsymb
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item"><div
-    id="pst-page-navigation-heading-2"
-    class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> 目次
   </div>
-  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">6.1. 線形回帰の一般的な性質</a><ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit-l2">6.1.1. <span class="math notranslate nohighlight">\(\clubsuit\)</span> L2正則化項がある場合への拡張</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">6.1.2. データの規模に関する注意点</a></li>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">6.1. データと予測を行列で表す</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">6.2. 最小二乗法から閉形式の解へ</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">6.2.1. 二乗誤差を最小にする</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">6.2.2. 勾配を0にすると正規方程式が得られる</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">6.2.3. 解は行列・ベクトルの演算で書ける</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit">6.2. <span class="math notranslate nohighlight">\(\clubsuit\)</span> ベイズ線形回帰</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">6.3. 学習の振り返りのためのチェックリスト</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">6.3. 数値例: 3次多項式を当てはめる</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">6.3.1. 数値計算とデータの規模に関する注意点</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">6.4. 学習の振り返りのためのチェックリスト</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit-l2">6.5. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 補足: L2正則化とベイズ的な解釈</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#l2">6.5.1. L2正則化を加えても閉じた形で解ける</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">6.5.2. 準備: ガウス雑音のもとでは最小二乗法は最尤推定になる</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mapl2">6.5.3. ガウス事前分布によるMAP推定とL2正則化</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">6.5.4. さらに: 重みの事後分布と予測の不確かさ</a></li>
+</ul>
+</li>
 </ul>
   </nav></div>
 
@@ -883,8 +989,8 @@ p(t^*|x,\boldsymbol{\mathrm{t}},\alpha,\beta) = \mathcal{N}(t^*|\tilde{\boldsymb
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
 
   <footer class="bd-footer">
   </footer>
